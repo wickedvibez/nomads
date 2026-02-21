@@ -1,0 +1,47 @@
+✅ The 4 Commands You’ll Use Forever
+After you edit your index.html (or any file):
+
+1️⃣ Open Git Bash
+Navigate to your project folder:
+cd "C:/Users/monst/OneDrive/Desktop/Nomads"
+
+2️⃣ Add your changes
+git add .
+This stages all modified files.
+
+3️⃣ Commit your changes
+git commit -m "Updated menu section"
+
+Change the message to describe what you updated.
+
+Examples:
+"Changed pricing"
+"Added new burger"
+"Updated styling"
+"Fixed mobile layout"
+
+4️⃣ Push to GitHub
+git push
+
+That’s it.
+
+🔥 What Happens After You Push?
+
+GitHub updates your repository.
+
+GitHub Pages automatically rebuilds your site.
+
+Within about 10–60 seconds, your live site updates.
+
+No need to re-enable anything.
+No need to redo setup.
+Just edit → add → commit → push.
+
+🧠 Pro Tip
+
+If you want to see what changed before committing:
+
+git status
+
+It will show you which files were modified.
+

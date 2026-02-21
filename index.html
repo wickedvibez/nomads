@@ -1,139 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nomads Food Truck</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    /* Reset & basic styles */
-    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif; }
-    body { line-height:1.6; color:#333; }
-    a { text-decoration:none; color:inherit; }
-    
-    /* Navigation */
-    header { position:fixed; width:100%; background:rgba(0,0,0,0.7); color:white; padding:15px 20px; z-index:1000; display:flex; justify-content:space-between; align-items:center; }
-    header nav a { margin-left:20px; font-weight:700; transition:0.3s; }
-    header nav a:hover { color:#ffcc00; }
-    .logo { font-size:1.5rem; font-weight:bold; color:#ffcc00; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nomads | Food Truck</title>
 
-    /* Hero Section */
-    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; height:100vh; background: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; text-align:center; color:white; }
-    .hero h1 { font-size:3rem; margin-bottom:20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);}
-    .hero p { font-size:1.5rem; text-shadow: 1px 1px 6px rgba(0,0,0,0.7);}
-    .hero button { margin-top:20px; padding:12px 25px; border:none; background:#ffcc00; color:#333; font-weight:bold; cursor:pointer; transition:0.3s; border-radius:5px; }
-    .hero button:hover { background:#e6b800; }
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 
-    /* Sections */
-    section { padding:80px 20px; max-width:1000px; margin:0 auto; }
-    h2 { text-align:center; margin-bottom:40px; font-size:2rem; color:#ffcc00; }
-
-    /* About */
-    .about p { max-width:700px; margin:0 auto; font-size:1.1rem; text-align:center; }
-
-    /* Menu */
-    .menu { display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
-    .menu-item { background:#f5f5f5; padding:20px; border-radius:10px; text-align:center; transition:0.3s; }
-    .menu-item:hover { transform: translateY(-5px); box-shadow:0 5px 15px rgba(0,0,0,0.2); }
-    .menu-item h3 { margin-bottom:10px; color:#333; }
-    .menu-item p { font-weight:bold; color:#ff6600; font-size:1.1rem; }
-
-    /* Contact */
-    .contact { text-align:center; }
-    .contact p { margin-bottom:10px; }
-    .contact a { color:#ffcc00; font-weight:bold; }
-    form { display:flex; flex-direction:column; max-width:500px; margin:20px auto 0; }
-    input, textarea { padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc; font-size:1rem; }
-    button.submit { background:#ffcc00; border:none; padding:12px; font-weight:bold; cursor:pointer; border-radius:5px; transition:0.3s; }
-    button.submit:hover { background:#e6b800; }
-
-    /* Footer */
-    footer { text-align:center; padding:20px; background:#333; color:white; }
-
-    /* Smooth scrolling */
-    html { scroll-behavior:smooth; }
-
-    /* Responsive */
-    @media(max-width:768px){
-      header { flex-direction:column; }
-      header nav { margin-top:10px; }
-      .hero h1 { font-size:2.2rem; }
-      .hero p { font-size:1.2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header>
-    <div class="logo">Nomads</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#menu">Menu</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header id="navbar">
+    <div class="container nav-container">
+      <div class="logo">NOMADS</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Find Us</a>
+      </nav>
+    </div>
   </header>
 
+  <!-- HERO -->
   <section class="hero">
-    <h1>Nomads Food Truck</h1>
-    <p>Custom Burgers, Hot Dogs & Fries on the Go!</p>
-    <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Check Our Menu</button>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Built Different. Served Fresh.</h1>
+      <p>Custom Burgers. Loaded Dogs. Crispy Fries.</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </div>
   </section>
 
-  <section id="about" class="about">
-    <h2>About Us</h2>
-    <p>Nomads is a passion project run by two brothers who love serving delicious, made-to-order comfort food on wheels. From juicy burgers to crispy fries, we bring flavor and fun wherever we park!</p>
+  <!-- ABOUT -->
+  <section id="about" class="section light fade-in">
+    <div class="container">
+      <h2>Two Brothers. One Mission.</h2>
+      <p>
+        Nomads is a family-run food truck built by two brothers with a passion
+        for bold flavor and fresh ingredients. We serve handcrafted burgers,
+        loaded hot dogs, and perfectly crisp fries — wherever the road takes us.
+      </p>
+    </div>
   </section>
 
-  <section id="menu" class="menu-section">
-    <h2>Our Menu</h2>
-    <div class="menu">
-      <div class="menu-item">
-        <h3>Classic Burger</h3>
-        <p>$8.99</p>
-      </div>
-      <div class="menu-item">
-        <h3>Cheese Dog</h3>
-        <p>$6.99</p>
-      </div>
-      <div class="menu-item">
-        <h3>Fries</h3>
-        <p>$3.50</p>
-      </div>
-      <div class="menu-item">
-        <h3>Double Bacon Burger</h3>
-        <p>$10.99</p>
-      </div>
-      <div class="menu-item">
-        <h3>Chili Dog</h3>
-        <p>$7.50</p>
-      </div>
-      <div class="menu-item">
-        <h3>Soda / Drink</h3>
-        <p>$2.50</p>
+  <!-- MENU -->
+  <section id="menu" class="section dark fade-in">
+    <div class="container">
+      <h2>Our Menu</h2>
+
+      <div class="menu-list">
+        <div class="menu-item">
+          <span>Classic Burger</span>
+          <span>$8.99</span>
+        </div>
+        <div class="menu-item">
+          <span>Double Bacon Burger</span>
+          <span>$10.99</span>
+        </div>
+        <div class="menu-item">
+          <span>Cheese Dog</span>
+          <span>$6.99</span>
+        </div>
+        <div class="menu-item">
+          <span>Chili Dog</span>
+          <span>$7.50</span>
+        </div>
+        <div class="menu-item">
+          <span>Fries</span>
+          <span>$3.50</span>
+        </div>
+        <div class="menu-item">
+          <span>Soda / Drink</span>
+          <span>$2.50</span>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <p>Follow us on <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
-    <p>Call: (555) 123-4567</p>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" rows="4" required></textarea>
-      <button type="submit" class="submit">Send Message</button>
-    </form>
+  <!-- CONTACT -->
+  <section id="contact" class="section light fade-in">
+    <div class="container">
+      <h2>Find Us</h2>
+      <p>Follow us on Instagram for daily locations and specials.</p>
+
+      <div class="contact-info">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <p>Call: (555) 123-4567</p>
+      </div>
+    </div>
   </section>
 
   <footer>
-    &copy; 2026 Nomads Food Truck. All Rights Reserved.
+    © 2026 Nomads Food Truck. All Rights Reserved.
   </footer>
 
-  <script>
-    // Optional JS: Smooth scroll for nav links (already handled by CSS scroll-behavior)
-    // Add small animation or other interactivity if needed in the future
-  </script>
-
+  <script src="script.js"></script>
 </body>
 </html>
